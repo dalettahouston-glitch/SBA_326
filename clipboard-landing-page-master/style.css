@@ -1,0 +1,233 @@
+:root {
+    --color-primary: hsl(171, 66%, 44%);
+    --color-primary-2: hsl(233, 100%, 69%);
+    --color-text: hsl(210, 10%, 33%);
+    --color-muted: hsl(201, 11%, 66%);
+    --font-body: 'Bai Jamjuree', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --max-width: 1100px;
+    --spacing: 1.5rem;
+}
+
+/* RESET */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: hsl(0, 0%, 100%);
+    padding: 2rem 1.5rem;
+    max-width: var(--max-width);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* TYPOGRAPHY */
+h1, h2, h3 {
+    font-weight: 600;
+    margin: 0 0 1rem;
+    color: var(--color-text);
+}
+
+p {
+    margin: 0 0 1.5rem;
+    color: var(--color-muted);
+}
+
+a {
+    color: var(--color-primary-2);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* BUTTONS */
+.download-buttons {
+    display: grid;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.ios-button,
+.mac-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1.25rem;
+    border: 0;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ios-button {
+    background: var(--color-primary);
+    color: white;
+}
+
+.mac-button {
+    background: var(--color-primary-2);
+    color: white;
+}
+
+.ios-button:hover,
+.mac-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* FLEX SECTIONS */
+.flex-div {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 3rem 0;
+    align-items: center;
+}
+
+/* IMAGES */
+.computer-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.device-image {
+    width: 100%;
+    margin: 3rem auto;
+    border-radius: 20px;
+    display: block;
+}
+
+/* BENEFITS */
+.benefits-section {
+    max-width: 480px;
+}
+
+/* MOBILE STACK — FIXED & CENTERED */
+.mobile-stacked {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.mobile-stacked > div {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+/* LOGOS */
+.logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    margin: 4rem 0;
+}
+
+.logos img {
+    width: 90px;
+    height: auto;
+}
+
+/* TOP LOGO CENTERING */
+body > div:first-of-type {
+    text-align: center;
+}
+
+body > div:first-of-type img {
+    display: block;
+    margin: 0 auto 1.5rem;
+    width: 120px;
+}
+
+/* BOTTOM SECTION */
+.bottom-section {
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.bottom-section p {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+.bottom-buttons {
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+/* FOOTER */
+.footer-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-section img {
+    width: 60px;
+    margin: 0;
+}
+
+.footer-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.footer-links a {
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-icons img {
+    width: 30px;
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+    .download-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .mobile-stacked > div {
+        width: 33%;
+    }
+
+    .flex-div {
+        flex-direction: row;
+        gap: 3rem;
+        align-items: flex-start;
+    }
+
+    .computer-image {
+        flex: 1;
+        max-width: 55%;
+    }
+
+    .benefits-section {
+        flex: 1;
+        padding-top: 1rem;
+    }
+
+    .device-image {
+        margin: 4rem 0;
+    }
+}
